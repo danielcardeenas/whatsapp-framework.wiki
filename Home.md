@@ -10,8 +10,8 @@ For ex.
     @self = the instance (You need this to send reply with mac -> mac.send_message(instance,...))
     @command = What comes after '!'. In this case "hola"
     @predicate = What comes after command. In this case "a todos"
-    @who = The jID of the person who sent this. In this case daniel (check below for retrieving the name)
-    @conversation = The jId of the conversation. In this case the group "ITS".
+    @who = The whatsapp user object who sent this. In this case daniel (check below for retrieving the name)
+    @conversation = The whatsapp conversation object. In this case the group "ITS".
                     NOTE: You can only send messages to conversations
 '''
 def handle_message(self, command, predicate, message_entity, who, conversation):
