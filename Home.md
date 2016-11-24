@@ -1,6 +1,6 @@
 ## Adding custom modules
 This method will fire every time a message starting with **!** is received.
-Take a look at [`layer.py` <sub>(line 121)<sub>](https://github.com/danielcardeenas/MacBot/blob/master/layer.py#L121).
+Take a look at [`main.py`](https://github.com/danielcardeenas/MacBot/blob/master/app/main.py#L21).
 
 ```python
 '''
