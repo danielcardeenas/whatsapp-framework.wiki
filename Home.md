@@ -21,8 +21,8 @@ From here you add your own commands.
 
 **For example:**
 ```python
-# Nigga who send the message (first name)
-who_name = message_entity.getNotify().split(" ")[0]
+# Nigga who send the message
+who_name = message_entity.getNotify()
 if command == "hi"
     answer = "Hi *" + who_name + "*"
     mac.send_message(self, answer, conversation)
